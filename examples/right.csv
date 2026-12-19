@@ -1,0 +1,6 @@
+namespace,payment_id,booked_at,kind,currency,amount,reference
+synthetic,001,2026-12-19T00:00:00Z,payment,KGS,100.00,A
+synthetic,002,2026-12-19T00:01:00Z,payment,KGS,101,B
+synthetic,005,2026-12-19T00:02:00Z,refund,KGS,250.50,C
+synthetic,009,2026-12-19T00:03:00Z,payment,KGS,75.30,D
+other,001,2026-12-19T00:00:00Z,payment,KGS,100,A
