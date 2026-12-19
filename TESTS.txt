@@ -1,0 +1,11 @@
+Python 3.12.16
+test_bad_header_and_broken_quoting_fail (test_payment_audit.AuditTests.test_bad_header_and_broken_quoting_fail) ... ok
+test_bad_rows_not_silently_discarded (test_payment_audit.AuditTests.test_bad_rows_not_silently_discarded) ... ok
+test_demo_counts_locations_and_read_only (test_payment_audit.AuditTests.test_demo_counts_locations_and_read_only) ... ok
+test_offset_bounds_and_valid_half_hour (test_payment_audit.AuditTests.test_offset_bounds_and_valid_half_hour) ... ok
+test_same_file_is_rejected (test_payment_audit.AuditTests.test_same_file_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.475s
+
+OK
